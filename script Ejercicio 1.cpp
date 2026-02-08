@@ -126,22 +126,21 @@ void cargarDatos(MatrizPeliculas &matriz) {
     for(auto &f : matriz) f.clear();
 
     // Datos cargados desde el archivo movies_dataset_sample.csv
-    matriz[0].push_back({"Spider-Man: No Way Home", 2002, 6.9f, 101.5, 'G', 88, "Romance"});
-    matriz[1].push_back({"Joker", 1962, 8.1f, 2468.7, 'P', 84, "Romance"});
-    matriz[2].push_back({"Parasite", 2003, 6.0f, 1057.4, 'P', 178, "Sci-Fi"});
-    matriz[0].push_back({"Frozen", 1956, 6.6f, 2396.0, 'P', 145, "Horror"});
-    matriz[1].push_back({"Pathaan", 2002, 4.6f, 1487.9, 'G', 95, "Horror"});
-    matriz[2].push_back({"Joker 2", 2018, 4.4f, 2343.1, 'P', 141, "Fantasy"});
-    matriz[0].push_back({"Gladiator", 2013, 6.0f, 1956.4, 'G', 104, "Comedy"});
+    matriz[0].push_back({"Spider-Man: No Way Home", 2021, 8.2f, 1921.8, 'P', 148, "Action"});
+    matriz[1].push_back({"Joker", 2019, 8.4f, 1074.5, 'R', 122, "Crime"});
+    matriz[2].push_back({"Parasite", 2019, 8.5f, 258.8, 'R', 132, "Thriller"});
+    matriz[0].push_back({"Frozen", 2013, 7.4f, 1290.0, 'P', 102, "Animation"});
+    matriz[1].push_back({"Pathaan", 2023, 5.7f, 1055.0, 'P', 146, "Action"});
+    matriz[2].push_back({"Joker 2", 2024, 5.3f, 206.4, 'R', 138, "Crime"});
+    matriz[0].push_back({"Gladiator", 2000, 8.5f, 503.0, 'R', 155, "Action"});
     matriz[1].push_back({"Joker 3", 2000, 9.3f, 2464.5, 'R', 116, "Action"});
-    matriz[2].push_back({"3 Idiots", 1950, 5.3f, 1185.6, 'P', 96, "Comedy"});
-    matriz[0].push_back({"Spider-Man 2", 2011, 7.1f, 1276.8, 'P', 97, "Biography"});
+    matriz[2].push_back({"3 Idiots", 2009, 8.4f, 90.0, 'P', 170, "Comedy"});
+    matriz[0].push_back({"Spider-Man 2", 2004, 7.5f, 795.1, 'P', 127, "Action"});
     matriz[1].push_back({"3 Idiots 2", 2012, 7.2f, 1216.1, 'P', 124, "Thriller"});
-    matriz[2].push_back({"Avatar", 2000, 7.3f, 2289.3, 'P', 132, "Biography"});
-    matriz[0].push_back({"Avengers: Endgame", 2022, 8.6f, 2108.8, 'P', 124, "Romance"});
-    matriz[1].push_back({"The Matrix", 2025, 5.7f, 105.0, 'P', 130, "Thriller"});
-    matriz[2].push_back({"RRR", 1991, 8.0f, 2044.6, 'G', 100, "Adventure"});
-
+    matriz[2].push_back({"Avatar", 2009, 7.9f, 2923.7, 'P', 162, "Sci-Fi"});
+    matriz[0].push_back({"Avengers: Endgame", 2019, 8.4f, 2797.8, 'P', 181, "Action"});
+    matriz[1].push_back({"The Matrix", 1999, 8.7f, 467.2, 'R', 136, "Sci-Fi"});
+    matriz[2].push_back({"RRR", 2022, 7.8f, 156.8, 'P', 187, "Action"});
     cout << "Datos cargados.\n";
 }
 
@@ -258,4 +257,5 @@ void recomendar(const MatrizPeliculas &matriz) {
                 cout << p.titulo << endl;
         }
     }
+
 }
